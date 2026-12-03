@@ -34,3 +34,24 @@ Hardware prototype completed.
 
 ## Technologies Used
 ESP32, IoT, Servo Motor Control, Arduino Cloud.
+
+## System Architecture
+
+The system uses an ESP32 microcontroller as the main controller. It communicates with the Arduino IoT Cloud platform through Wi-Fi. Two servo motors are connected to the ESP32 to provide horizontal and vertical antenna movement.
+
+The user controls the antenna position through two independent sliders on the IoT dashboard.
+
+## System Flow
+
+User Input → Arduino IoT Cloud Dashboard → Wi-Fi Communication → ESP32 Controller → Servo Motor Movement → Antenna Position Adjustment
+
+## Applications
+
+- Remote antenna positioning.
+- Wireless antenna alignment.
+- Educational IoT and embedded systems demonstrations.
+- Two-axis servo motor control applications.
+
+## Conclusion
+
+The IoT-Based Antenna Positioning System demonstrates the integration of embedded systems, servo motor control, and IoT technology. The prototype enables independent horizontal and vertical antenna positioning through an Arduino IoT Cloud dashboard.
