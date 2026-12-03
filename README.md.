@@ -1,0 +1,36 @@
+# IoT-Based Antenna Positioning System
+
+## Project Overview
+The IoT-Based Antenna Positioning System is designed to control antenna direction remotely using an IoT-based platform. The system uses a two-axis mechanism to adjust the antenna position for improved alignment.
+
+## Objectives
+- To develop a two-axis antenna positioning system.
+- To enable remote antenna movement through an IoT platform.
+- To demonstrate servo motor-based positioning control.
+
+## Components Used
+- ESP32 Microcontroller
+- Two Servo Motors (SG90)
+- Antenna positioning mechanism
+- External 5V power supply
+- Connecting wires
+
+## Working Principle
+The ESP32 acts as the main controller and receives positioning commands through the IoT dashboard. Based on the commands, the servo motors rotate along two axes to adjust the antenna direction.
+
+## Hardware Implementation
+The physical prototype consists of two servo motors arranged to provide horizontal and vertical antenna movement.
+
+## Project Demonstration
+The demonstration video and circuit diagram are uploaded in this repository.
+
+## Future Improvements
+- Automatic antenna alignment.
+- Signal-strength-based positioning.
+- Improved positioning accuracy.
+
+## Project Status
+Hardware prototype completed.
+
+## Technologies Used
+ESP32, IoT, Servo Motor Control, Arduino Cloud.
